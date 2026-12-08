@@ -1,0 +1,4 @@
+order_id,person_id,order_date,status,total_amount,currency
+1,100,2024-01-01,Delivered,not_a_number,USDT
+2,200,2024-01-02,Delivereded,abc,EURous
+3,3
